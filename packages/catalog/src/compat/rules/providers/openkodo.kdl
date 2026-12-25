@@ -1,7 +1,7 @@
 // OpenKodo (openkodo.ai): OpenAI-compatible chat, image, and video models behind
-// https://api.openkodo.ai/v1. `/v1/models` advertises the public roster, and the
-// same route with a key returns that account's entitled roster; its chat rows
-// advertise tool calling while the image/video SKUs do not.
+// https://api.openkodo.ai/v1. Discovery reads `/v1/models` with the stored key,
+// which returns that account's entitled roster; its chat rows advertise tool
+// calling while the image/video SKUs do not.
 provider "openkodo" {
 	default-model "deepseek-v4.1-flash-1214"
 	env "OPENKODO_API_KEY"
